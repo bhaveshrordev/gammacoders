@@ -1,0 +1,20 @@
+{
+  "source": "https://bhaveshsaluja.xyz/",
+  "reviewed": "2026-12-11",
+  "attribution": "Founder’s professional experience, as reported in his public portfolio",
+  "claims": {
+    "experience": ["8+ years", "Professional software engineering experience", "Experience section and introduction"],
+    "ai": ["AI integration", "MCP servers, RAG, structured outputs and tool calling", "Freelance AI & Ruby on Rails Developer"],
+    "rails": ["Rails engineering", "Full-stack engineering, REST APIs, PostgreSQL and automated testing", "Skills and experience"],
+    "remote": ["Remote collaboration", "Engineering with teams in India and internationally", "Public introduction and FAQs"],
+    "ops": ["$7,000+", "Monthly operating savings after stabilizing backend workflows", "Key Achievements"],
+    "upload": ["2×", "Faster video uploads after changing how large files reached object storage", "Key Achievements"],
+    "memory": ["~90%", "Less backend memory used in the redesigned upload pipeline", "Key Achievements"],
+    "api": ["$10,000+", "Annual API savings from replaying responses in tests", "Key Achievements"],
+    "query": ["40%", "Faster query execution after PostgreSQL refactoring", "Key Achievements"],
+    "processing": ["5 h to 30 min", "Processing time after moving work into Sidekiq jobs", "Key Achievements"],
+    "legacy": ["35%+", "Performance improvement from a legacy Rails migration and optimization", "Netguru experience"],
+    "rentola": ["Rentola", "Rails backend features, APIs, performance and AWS deployments", "Rentola experience"],
+    "netguru": ["Netguru", "Rails technical leadership, delivery, CI/CD and legacy modernization", "Netguru experience"]
+  }
+}

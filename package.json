@@ -1,0 +1,13 @@
+{
+  "name": "gammacoders",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate-content.mjs",
+    "check": "node scripts/check-site.mjs",
+    "test": "node --test",
+    "preview": "python3 -m http.server 8000 --bind 127.0.0.1 --directory dist"
+  }
+}

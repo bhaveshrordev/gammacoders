@@ -1,0 +1,9 @@
+[
+  ["Backend","Ruby, Ruby on Rails","Python, Node.js"],
+  ["Frontend","HTML5, CSS3, JavaScript, React (basic)","TypeScript, Next.js"],
+  ["Artificial intelligence","LLM API integration, prompt engineering","OpenAI, Anthropic, Gemini, Hugging Face, LangChain, LangGraph, Ollama"],
+  ["AI infrastructure","MCP, RAG, tool calling, AI agents","Embeddings, vector databases"],
+  ["Databases","PostgreSQL, MySQL, Elasticsearch","Redis, MongoDB, pgvector, Qdrant"],
+  ["Cloud & DevOps","AWS, Heroku, Cloudflare, Docker, Kubernetes, GitHub Actions","Jenkins"],
+  ["Automation","Sidekiq, event-driven architecture","n8n, Make, Zapier, webhooks"]
+]

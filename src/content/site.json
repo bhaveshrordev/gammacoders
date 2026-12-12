@@ -1,0 +1,12 @@
+{
+  "name": "Gammacoders",
+  "tagline": "Engineering the Intelligent Future.",
+  "founder": "Bhavesh Saluja",
+  "location": "Indore, Madhya Pradesh, India",
+  "portfolio": "https://bhaveshsaluja.xyz/",
+  "social": [
+    ["Founder on LinkedIn", "https://www.linkedin.com/in/bhaveshsaluja"],
+    ["Founder on Medium", "https://medium.com/@salujabhavesh"]
+  ],
+  "contactMode": "copy"
+}

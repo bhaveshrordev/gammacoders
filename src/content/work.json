@@ -1,0 +1,24 @@
+{
+  "projects": [
+    {"slug":"rentola","title":"Rentola","industry":"Property technology","category":"Web Applications","tags":["Ruby on Rails","REST APIs","AWS"],"claimIds":["rentola"],"summary":"Backend engineering for a rental platform, including critical Rails features, APIs, and cloud deployments.","contribution":"Bhavesh contributed to backend architecture, engineered features and APIs, and helped maintain AWS deployments during a freelance engagement.","status":"published"},
+    {"slug":"netguru","title":"Netguru","industry":"Software consulting","category":"Performance Engineering","tags":["Ruby on Rails","Docker","GitHub Actions"],"claimIds":["netguru"],"summary":"Rails technical leadership focused on maintainability, delivery, and legacy modernization.","contribution":"Bhavesh provided architecture guidance and code review, set up CI/CD with GitHub Actions and Docker, and led production Rails delivery during a contract engagement.","status":"published"},
+    {"slug":"chartrequest","title":"ChartRequest","status":"draft"},
+    {"slug":"pawzy","title":"Pawzy App","status":"draft"},
+    {"slug":"global-source-partners","title":"GlobalSourcePartners","status":"draft"},
+    {"slug":"nxzsound","title":"NXZSound","status":"draft"},
+    {"slug":"eric-ai","title":"Eric.Ai","status":"draft"},
+    {"slug":"procurement-express","title":"Procurement Express","status":"draft"},
+    {"slug":"protea","title":"Protea","status":"draft"},
+    {"slug":"intelivideo","title":"Intelivideo","status":"draft"},
+    {"slug":"reva-group","title":"Reva Group","status":"draft"},
+    {"slug":"intertouch","title":"InterTouch","status":"draft"}
+  ],
+  "caseStudies": [
+    {"slug":"large-video-uploads","title":"A lighter path for large video uploads","category":"Performance Engineering","industry":"Social video","tags":["Ruby on Rails","Cloudflare R2","Cloudflare Stream"],"claimIds":["upload","memory"],"summary":"A Rails social application needed to support video uploads above 200 MB without continuing to route large files through a memory-heavy backend path.","contribution":"Bhavesh redesigned upload handling to use presigned uploads through Cloudflare R2 and Stream. The case describes a previously reported founder engagement.","architecture":"Application requests upload authorization|Application issues presigned URL|Browser uploads media to storage|Streaming layer serves playback","service":"performance","status":"published"},
+    {"slug":"api-testing-costs","title":"Reducing paid API calls in testing","category":"API Development","industry":"Founder engineering engagement","tags":["Ruby","VCR","Automated testing"],"claimIds":["api"],"summary":"Development and test runs repeatedly called paid third-party APIs.","contribution":"Bhavesh introduced recording and replay of API responses using VCR to reduce repeat calls during tests.","architecture":"Test suite|Recorded interaction|Deterministic replay|Test assertion","service":"api-integrations","status":"published"},
+    {"slug":"database-query-performance","title":"Improving PostgreSQL query performance","category":"Performance Engineering","industry":"Founder engineering engagement","tags":["PostgreSQL","SQL","Profiling"],"claimIds":["query"],"summary":"Slow queries increased execution time and load in an existing system.","contribution":"Bhavesh refactored PostgreSQL queries to improve execution speed. The source does not specify the schema or execution plans.","architecture":"Baseline query|Query review|Refactor|Compare execution","service":"performance","status":"published"},
+    {"slug":"background-data-processing","title":"Moving long-running work into background jobs","category":"AI and Automation","industry":"Founder engineering engagement","tags":["Sidekiq","Background jobs","Ruby"],"claimIds":["processing"],"summary":"A data-processing workflow took hours and required manual effort.","contribution":"Bhavesh implemented Sidekiq background jobs to shorten processing and reduce manual work.","architecture":"Processing request|Job queue|Worker|Processed data","service":"automation","status":"published"},
+    {"slug":"operational-savings","title":"Reducing recurring operational losses","status":"draft"},
+    {"slug":"legacy-rails-modernization","title":"Modernizing a legacy Rails application","status":"draft"}
+  ]
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" role="img" aria-label="Gammacoders">
+  <g transform="translate(4 10)">
+    <path d="M6 4h24l6 7v14l-6 7H6l-6-7V11Z" fill="#292447"/>
+    <path d="m10 13-5 5 5 5m16-10 5 5-5 5M12 10h13m-9 0v16" fill="none" stroke="#beb2ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="16" cy="26" r="2" fill="#37e5c2"/>
+  </g>
+  <text x="53" y="38" font-family="Space Grotesk, DejaVu Sans, sans-serif" font-size="27" font-weight="700" fill="#f8fafc">Gamma<tspan fill="#c5baff">coders</tspan></text>
+</svg>

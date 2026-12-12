@@ -1,0 +1,25 @@
+@font-face{font-family:Inter;src:url("../fonts/inter.woff2") format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url("../fonts/space-grotesk.woff2") format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url("../fonts/jetbrains-mono.woff2") format("woff2");font-weight:400 600;font-display:swap}
+
+:root{
+  color-scheme:dark;
+  --background:#080d19;
+  --section:#101827;
+  --surface:#151e30;
+  --accent:#7964f2;
+  --accent-text:#c5baff;
+  --teal:#37e5c2;
+  --text:#f8fafc;
+  --muted:#a1a9bd;
+  --border:#253047;
+  --control-border:#687591;
+  --head:"Space Grotesk",system-ui,sans-serif;
+  --body:Inter,system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+  --width:80rem;
+  --read:46rem;
+  --gutter:clamp(1rem,4.5vw,4.5rem);
+  --section-space:clamp(3.75rem,8vw,7.5rem);
+  --radius:1rem;
+}
